@@ -19,3 +19,6 @@
 
 ### Currently learning
 AI security and agent development
+
+contact
+[LinkedIn](https://www.linkedin.com/in/fanavarroq/)
