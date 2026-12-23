@@ -9,12 +9,12 @@
 - **DFIR:** disk forensics, Windows event log analysis, endpoint triage
 - **Threat Hunting:** hypothesis-driven hunts on endpoint telemetry
 
-### Tools
-- Autopsy
-- Hayabusa
-- SentinelOne EDR
-- Velociraptor
+## 🛠️ Toolbox
 
+![Autopsy](https://img.shields.io/badge/Autopsy-1F2937?style=flat-square)
+![Hayabusa](https://img.shields.io/badge/Hayabusa-1F2937?style=flat-square)
+![SentinelOne](https://img.shields.io/badge/SentinelOne_EDR-6B21A8?style=flat-square)
+![Velociraptor](https://img.shields.io/badge/Velociraptor-166534?style=flat-square)
 
 ### Currently learning
 AI security and agent development
